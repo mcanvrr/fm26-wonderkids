@@ -33,6 +33,7 @@
 | Lucca Brughmans                | Belçika         | KL                         | Jong Genk                  | 17  | £21m    | 151 |
 | Julian Eyestone                | ABD             | KL                         | Brentford                  | 19  | £7m     | 150 |
 | Áron Yaakobishvili             | Macaristan      | KL                         | Gimnàstic Manresa          | 19  | £7m     | 150 |
+| Plamen Andreev                 | Bulgaristan     | KL                         | Feyenoord                  | 20  | £3m     | 150 |
 | Spike Brits                    | İngiltere       | KL                         | Manchester City            | 18  | £300k   | 149 |
 | Norberto Bedolla               | Meksika         | KL                         | Club América               | 19  | £375k   | 149 |
 | Owen Asemota                   | İngiltere       | KL                         | Aston Villa                | 17  | £2m     | 149 |
@@ -96,6 +97,7 @@
 | Jaime Vázquez                  | İspanya         | D (M)                      | Vigo B                     | 19  | £3m     | 155 |
 | Bleon Kurtuluş                 | İsveç           | D (M)                      | Malmö FF                   | 18  | £4m     | 155 |
 | Antal Yaakobishvili            | Macaristan      | D (M)                      | Tenerife                   | 20  | £4m     | 155 |
+| Thiago Pitarch                 | İspanya         | D (M)                      | Real Madrid                | 17  | £2m     | 155 |
 | Kacper Potulski                | Polonya         | D (M)                      | 1. FSV Mainz 05            | 17  | £19m    | 154 |
 | Mateo Mendoza                  | Arjantin        | D (M)                      | Godoy Cruz                 | 20  | £4m     | 154 |
 | Giovanni Leoni                 | İtalya          | D (M)                      | Liverpool                  | 18  | £27m    | 154 |
@@ -124,6 +126,7 @@
 | Mbekezeli Mbokazi              | Güney Afrika    | D (M)                      | Chicago                    | 19  | £6m     | 150 |
 | Yiğit Efe Demir                | Türkiye         | D (M)                      | Fenerbahçe                 | 20  | £10m    | 150 |
 | Mathys Angély                  | Fransa          | D (M)                      | RSCA Futures               | 18  | £3m     | 150 |
+| Sergey Muradyan                | Ermenistan      | D (M)                      | FC Noah                    | 20  | £500k   | 145 |
 
 ------------------------------------------------------------------------------------------------------------------------------------
  SAĞ BEK
@@ -305,6 +308,7 @@
 | Noah Nartey                    | Danimarka       | OS/OOS (M)                 | OL                         | 19  | £300m   | 157 |
 | Arthur Avom Ebong              | Kamerun         | OS (M)                     | FC Lorient                 | 20  | £10m    | 157 |
 | Louis Page                     | İngiltere       | OS/OOS (M)                 | Leicester                  | 16  | £10m    | 156 |
+| Holger Quintero                | Ekvador         | OS/OOS (M)                 | Independiente del Valle    | 16  | £1m     | 156 |
 | Serigne Ndiaye                 | Senegal         | OS (M)                     | Villarreal                 | 16  | £1m     | 156 |
 | Caleb Yirenkyi                 | Danimarka       | DOS, OS (M)                | FC Nordsjælland            | 19  | £12m    | 155 |
 | Kennet Eichhorn                | İsveç           | DOS, OS (M)                | Hertha BSC                 | 15  | £2m     | 155 |
@@ -334,6 +338,7 @@
 | Gomolemo Kekana                | Güney Afrika    | OS (M)                     | Sundowns                   | 19  | £245k   | 150 |
 | Bernardo Lima                  | Portekiz        | DOS, OS (M)                | FC Porto                   | 17  | £5m     | 150 |
 | Kacper Urbański                | Polonya         | OS/OOS (M)                 | Legia                      | 20  | £3m     | 150 |
+| Yuto Ozeki                     | Japonya         | OS (M)                     | Kawasaki Frontale          | 20  | £1m     | 150 |
 | Patrice Čović                  | Almanya         | OS/OOS (M)                 | SV Werder Bremen           | 18  | £4m     | 150 |
 | Aleksander Wyganowski          | Polonya         | DOS, OS (M)                | Legia                      | 16  | £2m     | 150 |
 | Kjell Wätjen                   | Almanya         | DOS, OS (M)                | VfL Bochum 1848            | 19  | £3m     | 150 |
@@ -381,9 +386,11 @@
 | Ibrahim Maza                   | Cezayir         | OS/OOS (M)                 | Bayer 04 Leverkusen        | 19  | £56m    | 165 |
 | Johan Manzambi                 | İsviçre         | DOS, OS/OOS (M)            | Sport-Club Freiburg        | 19  | £66m    | 165 |
 | Kees Smit                      | Hollanda        | DOS, OS/OOS (M)            | AZ                         | 19  | £62m    | 165 |
+| Max Dowman                     | İngiltere       | OOS (M)                    | Arsenal                    | 16  | £3m     | 165 |
 | Isaac Babadi                   | Hollanda        | OS/OOS (M)                 | Antwerp                    | 20  | £29m    | 164 |
 | Luís Guilherme                 | Brezilya        | OOS (Sağ, M)               | Sporting CP                | 19  | £45m    | 163 |
 | Bence Dárdai                   | Almanya         | OS/OOS (M)                 | VfL Wolfsburg              | 19  | £28m    | 162 |
+| Ebrima Tunkara                 | İspanya         | OOS (M)                    | Barcelona                  | 15  | £2m     | 162 |
 | Lennart Karl                   | Almanya         | OOS (Sağ, M)               | Bayern München             | 17  | £26m    | 162 |
 | Facundo Buonanotte             | Arjantin        | OOS (Sağ, M)               | Leeds                      | 20  | £39m    | 162 |
 | Toni Fernández                 | İspanya         | OS/OOS (M), SNT            | Barcelona                  | 17  | £17m    | 160 |
@@ -391,6 +398,7 @@
 | Francis Onyeka                 | Almanya         | OS/OOS (M)                 | VfL Bochum 1848            | 18  | £7m     | 160 |
 | Tommaso Rubino                 | İtalya          | OOS (M)                    | Carrarese                  | 18  | £6m     | 160 |
 | Josh Sonni-Lambie              | İngiltere       | OOS (M), SNT               | Liverpool                  | 17  | £4m     | 160 |
+| Cavan Sullivan                 | ABD             | OOS (M)                    | Philadelphia               | 16  | £2m     | 160 |
 | Peio Canales                   | İspanya         | OS/OOS (M)                 | Real Santander             | 20  | £17m    | 160 |
 | Kendry Páez                    | Ekvador         | OOS (M)                    | River Plate                | 18  | £25m    | 159 |
 | Mattéo Bancillon               | Fransa          | OOS (M)                    | OGC Nice                   | 16  | £4m     | 159 |
@@ -402,6 +410,7 @@
 | João Borne                     | Brezilya        | OOS (M)                    | Grêmio                     | 17  | £13k    | 158 |
 | Andrija Maksimović             | Sırbistan       | OS (M), OOS (Sağ, M)       | RB Leipzig                 | 18  | £12m    | 158 |
 | Jordan Barrera                 | Kolombiya       | OOS (Sol, M)               | BOT                        | 19  | £10m    | 158 |
+| Edwin Quintero                 | Ekvador         | OOS (Sağ, M)               | Independiente del Valle    | 16  | £1m     | 158 |
 | Noah Nartey                    | Danimarka       | OS/OOS (M)                 | OL                         | 19  | £300m   | 157 |
 | Alphadjo Cissé                 | İtalya          | OS (M), OOS (Sol, M)       | Catanzaro                  | 18  | £9m     | 157 |
 | Romelle Donovan                | İngiltere       | OOS (M)                    | Brentford                  | 18  | £14m    | 157 |
@@ -409,10 +418,13 @@
 | Arijon Ibrahimović             | Almanya         | OOS (Sol, M)               | 1. FC Heidenheim 1846      | 19  | £25m    | 156 |
 | Louis Page                     | İngiltere       | OS/OOS (M)                 | Leicester                  | 16  | £10m    | 156 |
 | Gabin Bernardeau               | Fransa          | OOS (M)                    | OGC Nice                   | 19  | £5m     | 156 |
+| Holger Quintero                | Ekvador         | OS/OOS (M)                 | Independiente del Valle    | 16  | £1m     | 156 |
 | Mateus Mané                    | Portekiz        | OOS (Sağ, Sol, M), SNT     | Wolves                     | 17  | £25m    | 155 |
+| Kieran Morrison                | Kuzey İrlanda   | OOS (Sağ, M)               | Liverpool                  | 18  | £5m     | 155 |
 | Mikey Moore                    | İngiltere       | OOS (Sol, M)               | Rangers                    | 17  | £21m    | 155 |
 | Mattia Liberali                | İtalya          | OOS (Sağ, M)               | Catanzaro                  | 18  | £4m     | 155 |
 | Amir Ibragimov                 | İngiltere       | OOS (M)                    | Manchester United          | 17  | £5m     | 155 |
+| Akin Ali Özcan                 | Türkiye         | OOS (M)                    | Ajax                       | 16  | £1m     | 155 |
 | Tomás Parmo                    | Arjantin        | OOS (M)                    | Independiente              | 17  | £12m    | 154 |
 | Tian Nai Koren                 | Slovenya        | OOS (M)                    | Club Brugge                | 15  | £17m    | 154 |
 | Love Arrhov                    | İsveç           | OS/OOS (M)                 | Eintracht Frankfurt        | 17  | £9m     | 154 |
@@ -477,12 +489,14 @@
 | Minsu Kim                      | Güney Kore      | OOS (Sağ, Sol, M)          | F.C. Andorra               | 19  | £4m     | 159 |
 | Sindre Walle Egeli             | Norveç          | OOS (Sağ)                  | Ipswich                    | 19  | £17m    | 159 |
 | Anton Matković                 | Hırvatistan     | OOS (Sağ), SNT             | Osijek                     | 19  | £4m     | 158 |
+| Edwin Quintero                 | Ekvador         | OOS (Sağ, M)               | Independiente del Valle    | 16  | £1m     | 158 |
 | Andrija Maksimović             | Sırbistan       | OS (M), OOS (Sağ, M)       | RB Leipzig                 | 18  | £12m    | 158 |
 | Edmund Baidoo                  | Gana            | OOS (Sağ)                  | FC RB Salzburg             | 19  | £15m    | 157 |
 | Roger Fernandes                | Portekiz        | OOS (Sağ)                  | Al-Ittihad                 | 19  | £40m    | 156 |
 | Cristian Florez                | İspanya         | OOS (Sağ)                  | Atlético Madrid            | 17  | £1m     | 156 |
 | Julien Duranville              | Belçika         | OOS (Sağ, Sol)             | Basel                      | 19  | £10m    | 156 |
 | Mattia Liberali                | İtalya          | OOS (Sağ, M)               | Catanzaro                  | 18  | £4m     | 155 |
+| Kieran Morrison                | Kuzey İrlanda   | OOS (Sağ, M)               | Liverpool                  | 18  | £5m     | 155 |
 | Facundo Jainikoski             | Arjantin        | OOS (Sağ)                  | Argentinos Jrs.            | 17  | £12m    | 155 |
 | Mateus Mané                    | Portekiz        | OOS (Sağ, Sol, M), SNT     | Wolves                     | 17  | £25m    | 155 |
 | Harry Howell                   | İngiltere       | OOS (Sağ, M)               | Brighton                   | 17  | £8m     | 154 |
@@ -614,6 +628,7 @@
 | Pau Cabanes                    | İspanya         | SNT                        | Villarreal                 | 20  | £36m    | 163 |
 | Sidiki Chérif                  | Gine            | OOS (Sol), SNT             | Fenerbahçe                 | 18  | £17m    | 163 |
 | Sami Bouhoudane                | Hollanda        | SNT                        | PSV                        | 17  | £11m    | 160 |
+| Antonio Arena                  | İtalya          | SNT                        | AS Roma                    | 16  | £3m     | 160 |
 | Toni Fernández                 | İspanya         | OS/OOS (M), SNT            | Barcelona                  | 17  | £17m    | 160 |
 | Enzo Molebe                    | Fransa          | OOS (Sol), SNT             | Montpellier                | 17  | £6m     | 160 |
 | Santiago Castro                | Arjantin        | SNT                        | Bologna                    | 20  | £59m    | 160 |
@@ -659,6 +674,8 @@
 | Saïd Remadnia                  | Fransa          | OOS (Sol), SNT             | Olympique de Marseille     | 16  | £1m     | 151 |
 | Eliezer Mayenda                | İspanya         | SNT                        | Sunderland                 | 20  | £12m    | 151 |
 | Lequincio Zeefuik              | Hollanda        | SNT                        | Heracles Almelo            | 20  | £10m    | 150 |
+| Cristiano Junior               | Portekiz        | SNT                        | Al-Nassr                   | 15  | £100k   | 150 |
+| Kai Rooney                     | İngiltere       | SNT                        | Manchester United          | 16  | £1m     | 150 |
 | Ilyas Ansah                    | Almanya         | OOS (Sol), SNT             | 1. FC Union Berlin         | 20  | £9m     | 150 |
 | Maat Daniel Caprini            | İtalya          | OOS (Sol), SNT             | Mantova                    | 19  | £400k   | 150 |
 | Mason Melia                    | İrlanda         | SNT                        | Tottenham Hotspur          | 17  | £4m     | 150 |
